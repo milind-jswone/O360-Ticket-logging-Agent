@@ -1,0 +1,13 @@
+.env
+*.pyc
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+O360TicketLoggingAgent/Output/*
+!O360TicketLoggingAgent/Output/README.md
+O360TicketLoggingAgent/Samples/*
+!O360TicketLoggingAgent/Samples/README.md
+O360TicketLoggingAgent/Logs/*.log
+!O360TicketLoggingAgent/Logs/activity.log
+!O360TicketLoggingAgent/Logs/error.log

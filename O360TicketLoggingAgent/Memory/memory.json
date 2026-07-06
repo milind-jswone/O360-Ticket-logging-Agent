@@ -1,0 +1,14 @@
+{
+  "agent": "O360 Ticket Logging Agent",
+  "created_on": "2026-07-06",
+  "last_run": null,
+  "last_action": null,
+  "state": {
+    "pending_items": [],
+    "completed_items": [],
+    "run_history": []
+  },
+  "known_issues": [],
+  "field_mapping_notes": [],
+  "enrichment_notes": []
+}
